@@ -1,92 +1,12 @@
 {
   "type": "FeatureCollection",
-  "lastPublished": 1798153142000,
+  "lastPublished": 1798167992000,
   "layerName": "Flood",
   "rights": {
     "copyright": "Transport for NSW",
     "licence": "https://opendata.transport.nsw.gov.au/dataset/live-traffic-hazards"
   },
   "features": [
-    {
-      "type": "Feature",
-      "id": 299176,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.153525,
-          -33.9327692
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": false,
-        "isNewIncident": false,
-        "publicTransport": "",
-        "impactingNetwork": true,
-        "subCategoryB": null,
-        "arrangementAttachments": [],
-        "isInitialReport": false,
-        "created": 1798152636000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Avoid the area",
-        "adviceB": "Use an alternative route",
-        "adviceC": " ",
-        "incidentKind": "Unplanned",
-        "mainCategory": "FLOODING",
-        "lastUpdated": 1798152647439,
-        "otherAdvice": "<p>There is no access to or from Gertrude St.</p>",
-        "arrangementElements": [],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": [
-          "Emergency services"
-        ],
-        "encodedPolylines": [
-          {
-            "levels": "",
-            "direction": "BOTH_DIRECTIONS",
-            "coords": "xnbnEodqy[z@kBr@uAP_@Ra@nBoENa@"
-          }
-        ],
-        "displayName": "FLOODING",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "Princes Highway",
-            "delay": "",
-            "impactedLanes": [
-              {
-                "affectedDirection": "All directions",
-                "closedLanes": "",
-                "description": "",
-                "extent": "Affected",
-                "numberOfLanes": "",
-                "roadType": ""
-              }
-            ],
-            "locationQualifier": "at",
-            "mainStreet": "Gertrude Street",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "",
-            "suburb": "Arncliffe",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "Local road",
-        "CategoryIcon": "Flood"
-      }
-    },
     {
       "type": "Feature",
       "id": 299140.0,
@@ -105,7 +25,7 @@
         "speedLimit": -1,
         "weblinkUrl": null,
         "expectedDelay": -1,
-        "ended": false,
+        "ended": true,
         "isNewIncident": false,
         "publicTransport": "",
         "impactingNetwork": true,
@@ -121,7 +41,7 @@
         "adviceC": "Allow extra travel time",
         "incidentKind": "Unplanned",
         "mainCategory": "FLOODING",
-        "lastUpdated": 1798152695225,
+        "lastUpdated": 1798155845166,
         "otherAdvice": "",
         "arrangementElements": [],
         "diversions": "<p><strong>Westbound</strong>: Wakehurst Pkwy, Warringah Rd, Forest Way, Morgan Rd, to Oxford Falls Rd.</p><p><strong>Eastbound</strong>: Oxford Falls Rd, Morgan Rd, Forest Way, Warringah Rd, to Wakehurst Pkwy.</p>",
@@ -130,13 +50,7 @@
         "attendingGroups": [
           "Emergency services"
         ],
-        "encodedPolylines": [
-          {
-            "levels": "",
-            "direction": "BOTH_DIRECTIONS",
-            "coords": "dr{lE_zbz[L{ABK?G@EDUDK@ABGFIDGBCDCDEDCFCJCJEVGVKHEFCHEPMPSFK"
-          }
-        ],
+        "encodedPolylines": [],
         "displayName": "FLOODING",
         "roads": [
           {
@@ -169,6 +83,162 @@
     },
     {
       "type": "Feature",
+      "id": 299167,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1461995,
+          -33.8699964
+        ],
+        "collections": []
+      },
+      "properties": {
+        "webLinks": [],
+        "headline": "FLOODING HABERFIELD City West Link/Dobroyd Parade near Boomerang Street",
+        "periods": [],
+        "speedLimit": -1,
+        "weblinkUrl": null,
+        "expectedDelay": -1,
+        "ended": true,
+        "isNewIncident": false,
+        "publicTransport": "",
+        "impactingNetwork": true,
+        "subCategoryB": null,
+        "arrangementAttachments": [],
+        "isInitialReport": false,
+        "created": 1798149580000,
+        "isMajor": true,
+        "name": null,
+        "subCategoryA": "null",
+        "adviceA": "Avoid the area",
+        "adviceB": "Use an alternative route",
+        "adviceC": "Never drive through floodwater",
+        "incidentKind": "Unplanned",
+        "mainCategory": "FLOODING",
+        "lastUpdated": 1798160799694,
+        "otherAdvice": "",
+        "arrangementElements": [],
+        "diversions": "<p>Consider using Parramatta Rd instead.</p>",
+        "additionalInfo": [],
+        "weblinkName": null,
+        "attendingGroups": [
+          "Transport for NSW"
+        ],
+        "encodedPolylines": [],
+        "displayName": "FLOODING",
+        "roads": [
+          {
+            "conditionTendency": "",
+            "crossStreet": "Boomerang Street",
+            "delay": "",
+            "impactedLanes": [
+              {
+                "affectedDirection": "Westbound",
+                "closedLanes": "",
+                "description": "",
+                "extent": "Closed",
+                "numberOfLanes": "",
+                "roadType": "Road"
+              },
+              {
+                "affectedDirection": "Eastbound",
+                "closedLanes": "",
+                "description": "",
+                "extent": "Affected",
+                "numberOfLanes": "",
+                "roadType": ""
+              }
+            ],
+            "locationQualifier": "near",
+            "mainStreet": "City West Link/Dobroyd Parade",
+            "quadrant": "",
+            "queueLength": 0,
+            "region": "Sydney",
+            "secondLocation": "",
+            "suburb": "Haberfield",
+            "trafficVolume": ""
+          }
+        ],
+        "isLocalRoad": "State road",
+        "CategoryIcon": "Flood"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 299181,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.0492497,
+          -34.0205428
+        ],
+        "collections": []
+      },
+      "properties": {
+        "webLinks": [],
+        "headline": "",
+        "periods": [],
+        "speedLimit": -1,
+        "weblinkUrl": null,
+        "expectedDelay": -1,
+        "ended": true,
+        "isNewIncident": false,
+        "publicTransport": "",
+        "impactingNetwork": true,
+        "subCategoryB": null,
+        "arrangementAttachments": [],
+        "isInitialReport": false,
+        "created": 1798154968000,
+        "isMajor": false,
+        "name": null,
+        "subCategoryA": "null",
+        "adviceA": "Never drive through floodwater",
+        "adviceB": "Use an alternative route",
+        "adviceC": "Allow extra travel time",
+        "incidentKind": "Unplanned",
+        "mainCategory": "FLOODING",
+        "lastUpdated": 1798161002951,
+        "otherAdvice": "",
+        "arrangementElements": [],
+        "diversions": "",
+        "additionalInfo": [],
+        "weblinkName": null,
+        "attendingGroups": [
+          "Emergency services"
+        ],
+        "encodedPolylines": [],
+        "displayName": "FLOODING",
+        "roads": [
+          {
+            "conditionTendency": "",
+            "crossStreet": "Woronora River",
+            "delay": "",
+            "impactedLanes": [
+              {
+                "affectedDirection": "Both directions",
+                "closedLanes": "",
+                "description": "",
+                "extent": "Closed",
+                "numberOfLanes": "",
+                "roadType": "Road"
+              }
+            ],
+            "locationQualifier": "at",
+            "mainStreet": "Menai Road",
+            "quadrant": "",
+            "queueLength": 0,
+            "region": "Sydney",
+            "secondLocation": "",
+            "suburb": "Woronora",
+            "trafficVolume": ""
+          }
+        ],
+        "isLocalRoad": "State road",
+        "CategoryIcon": "Flood"
+      }
+    },
+    {
+      "type": "Feature",
       "id": 299170.0,
       "geometry": {
         "type": "Point",
@@ -194,7 +264,7 @@
         "speedLimit": -1,
         "weblinkUrl": null,
         "expectedDelay": -1,
-        "ended": false,
+        "ended": true,
         "isNewIncident": false,
         "publicTransport": "",
         "impactingNetwork": true,
@@ -210,20 +280,14 @@
         "adviceC": "Allow extra travel time",
         "incidentKind": "Unplanned",
         "mainCategory": "FLOODING",
-        "lastUpdated": 1798152722447,
+        "lastUpdated": 1798161016785,
         "otherAdvice": "<p>Visitors are encouraged to check the <a href=\"https://www.nationalparks.nsw.gov.au/visit-a-park/parks/royal-national-park/local-alerts\" target=\"_blank\">Royal National Park local alerts</a> for updates on precinct access.</p>",
         "arrangementElements": [],
         "diversions": "<p><strong>From Waterfall:</strong> Princes Hwy, Mckell Ave, and Sir Bertram Stevens Dr.</p><p><strong>From Stanwell Tops:</strong> Lawrence Hargrave Dr, Otford Rd, Lady Wakehurst Dr, to access Sir Bertram Stevens Dr.</p>",
         "additionalInfo": [],
         "weblinkName": null,
         "attendingGroups": null,
-        "encodedPolylines": [
-          {
-            "levels": "",
-            "direction": "BOTH_DIRECTIONS",
-            "coords": "|{}nEgh~x[@EDGP]HMFKFKHKBEBEDCBC@CBABA@AB?@A"
-          }
-        ],
+        "encodedPolylines": [],
         "displayName": "FLOODING",
         "roads": [
           {
@@ -256,46 +320,45 @@
     },
     {
       "type": "Feature",
-      "id": 299174,
+      "id": 299168,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          151.156273,
-          -33.935467
+          151.18033,
+          -33.920614
         ],
         "collections": []
       },
       "properties": {
         "webLinks": [],
-        "headline": "FLOODING ARNCLIFFE Marsh Street between Flora Street and Innesdale Road",
+        "headline": "",
         "periods": [],
         "speedLimit": -1,
         "weblinkUrl": null,
         "expectedDelay": -1,
-        "ended": false,
+        "ended": true,
         "isNewIncident": false,
         "publicTransport": "",
         "impactingNetwork": true,
         "subCategoryB": null,
         "arrangementAttachments": [],
         "isInitialReport": false,
-        "created": 1798152048000,
-        "isMajor": true,
+        "created": 1798149800000,
+        "isMajor": false,
         "name": null,
         "subCategoryA": "null",
         "adviceA": "Avoid the area",
         "adviceB": "Use an alternative route",
-        "adviceC": "Never drive through floodwater",
+        "adviceC": "Plan your journey",
         "incidentKind": "Unplanned",
         "mainCategory": "FLOODING",
-        "lastUpdated": 1798153123595,
-        "otherAdvice": "",
+        "lastUpdated": 1798163626546,
+        "otherAdvice": "<p>Road closure lines provided by Google Maps may not be up to date. </p>",
         "arrangementElements": [],
         "diversions": "",
         "additionalInfo": [],
         "weblinkName": null,
         "attendingGroups": [
-          "Emergency services",
           "Transport for NSW"
         ],
         "encodedPolylines": [],
@@ -303,7 +366,7 @@
         "roads": [
           {
             "conditionTendency": "",
-            "crossStreet": "Flora Street",
+            "crossStreet": "Venice Street",
             "delay": "",
             "impactedLanes": [
               {
@@ -313,16 +376,24 @@
                 "extent": "Closed",
                 "numberOfLanes": "",
                 "roadType": "Road"
+              },
+              {
+                "affectedDirection": "Westbound",
+                "closedLanes": "1",
+                "description": "Lane 2",
+                "extent": "Lanes closed",
+                "numberOfLanes": "2",
+                "roadType": ""
               }
             ],
-            "locationQualifier": "between",
-            "mainStreet": "Marsh Street",
+            "locationQualifier": "near",
+            "mainStreet": "Ricketty Street/Canal Road",
             "quadrant": "",
             "queueLength": 0,
             "region": "Sydney",
-            "secondLocation": "Innesdale Road",
-            "suburb": "Arncliffe",
-            "trafficVolume": "Heavy"
+            "secondLocation": "",
+            "suburb": "Mascot",
+            "trafficVolume": ""
           }
         ],
         "isLocalRoad": "State road",
